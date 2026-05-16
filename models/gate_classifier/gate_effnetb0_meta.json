@@ -1,0 +1,12 @@
+{
+  "device": "mps",
+  "classes": {
+    "eye": 0,
+    "not_eye": 1
+  },
+  "img_size": 224,
+  "model": "efficientnet_b0",
+  "best_val_acc": 1.0,
+  "test_acc": 1.0,
+  "ckpt_path": "models/gate_classifier/gate_effnetb0_best.pth"
+}

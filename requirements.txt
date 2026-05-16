@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+torch
+torchvision
+pillow
+numpy
+opencv-python
+scikit-learn
+joblib
+python-multipart
+supabase
+gotrue
+postgrest
+realtime
+storage3
