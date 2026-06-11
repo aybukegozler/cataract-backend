@@ -1,15 +1,14 @@
-fastapi
-uvicorn
-torch
-torchvision
-pillow
-numpy
-opencv-python
-scikit-learn
-joblib
-python-multipart
-supabase
-gotrue
-postgrest
-realtime
-storage3
+# CPU-only PyTorch wheel'leri (CUDA'sız, çok daha küçük ve hızlı kurulum)
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# --- Sadece api.py'nin ihtiyac duydugu paketler ---
+# supabase / scikit-learn / joblib KALDIRILDI: api.py bunlari kullanmiyor ve
+# supabase'in eski "requests==2.25.1" pini pip'i resolution-too-deep'e sokuyordu.
+fastapi==0.115.0
+uvicorn==0.30.6
+python-multipart==0.0.9
+pillow==10.4.0
+numpy==1.26.4
+torch==2.2.2+cpu
+torchvision==0.17.2+cpu
+opencv-python-headless==4.10.0.84
